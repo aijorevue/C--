@@ -1,7 +1,8 @@
 #include "class.h"
 void suiji(gupiao stocks[])
 {
-    srand(time(NULL));  // 结合时间和纳秒
+    srand(time(NULL)); 
+    printf("股票行情更新中...\n");
     
     int raise_or_fall = rand() % 100;
     
